@@ -1,0 +1,277 @@
+{
+	"info": {
+		"_postman_id": "c93a50a4-c91a-4be0-add3-44c37882d8b7",
+		"name": "soar-school-api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "18285377",
+		"_collection_link": "https://speeding-satellite-392551.postman.co/workspace/My-Workspace~c01dfe59-a5da-4842-890a-44a1993bd17c/collection/18285377-c93a50a4-c91a-4be0-add3-44c37882d8b7?action=share&source=collection_link&creator=18285377"
+	},
+	"item": [
+		{
+			"name": "Register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"School Admin\",\r\n  \"email\": \"admin2@school.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"school_admin\",\r\n  \"school\": \"69995ff2f1b5c2f391ac527e\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"admin2@school.com\",\r\n  \"password\": \"123456\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add schools",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk1ZDBlZjFiNWMyZjM5MWFjNTI3YSIsInJvbGUiOiJzdXBlcmFkbWluIiwiaWF0IjoxNzcxNjU4OTUxfQ.di0fHRiyqjAnB_yTVCVrqQovPjx52Hz6ylIzVwq4zWE",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"ABC School\",\r\n  \"email\": \"abc@school.com\",\r\n  \"phone\": \"9999999999\",\r\n  \"address\": \"Surat\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/schools",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"schools"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add classroom",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk3ZWI5NmRiN2NmMTFhYzg4YzczZCIsInJvbGUiOiJzY2hvb2xfYWRtaW4iLCJzY2hvb2wiOiI2OTk5NWZmMmYxYjVjMmYzOTFhYzUyN2UiLCJpYXQiOjE3NzE2NjcxNTJ9._ZBxnMFoKg672BAJ-Xe4KrTR230eZh6Gu2BjrpRTuVE",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Class 2\",\r\n  \"capacity\": 20,\r\n  \"resources\": [\"Projector\"]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/classrooms",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"classrooms"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add student",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk3ZWI5NmRiN2NmMTFhYzg4YzczZCIsInJvbGUiOiJzY2hvb2xfYWRtaW4iLCJzY2hvb2wiOiI2OTk5NWZmMmYxYjVjMmYzOTFhYzUyN2UiLCJpYXQiOjE3NzE2NjcxNTJ9._ZBxnMFoKg672BAJ-Xe4KrTR230eZh6Gu2BjrpRTuVE",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"firstName\": \"Ravi\",\r\n  \"lastName\": \"Patel\",\r\n  \"classroom\": \"69997ee06db7cf11ac88c740\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/students",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"students"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Tansfer Student",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk3ZWI5NmRiN2NmMTFhYzg4YzczZCIsInJvbGUiOiJzY2hvb2xfYWRtaW4iLCJzY2hvb2wiOiI2OTk5NWZmMmYxYjVjMmYzOTFhYzUyN2UiLCJpYXQiOjE3NzE2NjcxNTJ9._ZBxnMFoKg672BAJ-Xe4KrTR230eZh6Gu2BjrpRTuVE",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"classroom\": \"699981066db7cf11ac88c74a\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/students/69997fe36db7cf11ac88c746/transfer",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"students",
+						"69997fe36db7cf11ac88c746",
+						"transfer"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Schools",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk1ZDBlZjFiNWMyZjM5MWFjNTI3YSIsInJvbGUiOiJzdXBlcmFkbWluIiwiaWF0IjoxNzcxNjU4OTUxfQ.di0fHRiyqjAnB_yTVCVrqQovPjx52Hz6ylIzVwq4zWE",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:5000/schools",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"schools"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Student",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTk3ZWI5NmRiN2NmMTFhYzg4YzczZCIsInJvbGUiOiJzY2hvb2xfYWRtaW4iLCJzY2hvb2wiOiI2OTk5NWZmMmYxYjVjMmYzOTFhYzUyN2UiLCJpYXQiOjE3NzE2NjcxNTJ9._ZBxnMFoKg672BAJ-Xe4KrTR230eZh6Gu2BjrpRTuVE",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:5000/students",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"students"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
